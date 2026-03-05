@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @sjtupz
 - 👀 I’m interested in visualization, human-computer interaction and diffusion.
 - 🌱 I’m currently learning how to realize the visualize operation of a small game.
-- 📫 How to reach me pz-23dy@sjtu.edu.cn or 3633196957@qq.com(the latter is better)
+- 📫 How to reach me pz-23dy@sjtu.edu.cn or 3633196957@qq.com
 - ⚡ Fun fact: I'm interested in fingerstyle guitar and Rubic's cube, and I'm looking forward to meet someone have the same hobby
 
 <!---
